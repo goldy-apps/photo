@@ -1,5 +1,5 @@
-const CACHE='goldy-photo-20261209-0732';
-const SHELL=['./','./index.html','./album.css?v=20261209-0732','./album.js?v=20261209-0732','./manifest.webmanifest','./goldy-icon-8ab1323a67-180.png','./goldy-icon-8ab1323a67-192.png','./goldy-icon-8ab1323a67-512.png'];
+const CACHE='goldy-photo-20261209-0758-icon';
+const SHELL=['./','./index.html','./album.css?v=20261209-0732','./album.js?v=20261209-0732','./manifest.webmanifest?v=20261209-0758','./goldy-album-icon-82e848f6c6-180.png','./goldy-album-icon-82e848f6c6-192.png','./goldy-album-icon-82e848f6c6-512.png'];
 const scope=new URL(self.registration.scope);
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('goldy-photo-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
