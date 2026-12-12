@@ -1,8 +1,9 @@
 {
-  "name": "金耀魔法相册 · Goldy Magic Album",
-  "short_name": "Goldy Album",
-  "start_url": "./",
-  "scope": "./",
+  "id": "/photo/",
+  "name": "金耀魔法云盘 · Goldy Magic Drive",
+  "short_name": "金耀魔法云盘",
+  "start_url": "/drive/",
+  "scope": "/drive/",
   "display": "standalone",
   "background_color": "#fffaf0",
   "lang": "zh-CN",
